@@ -5,7 +5,7 @@ The central focus of the software is to load text and multimedia files for quali
 > \[!NOTE]
 > This software is currently in beta. While I consider it mostly feature-complete and use it as my daily driver, you may encounter bugs, visual quirks, etc. Please report any issues and suggestions for improvements!
 
-!\[Active Project Dashboard](docs/screenshots/dashboard.jpg)
+![Active Project Dashboard](docs/screenshots/dashboard.jpg)
 
 QCnext uses a single-window **Workspace Layout** organized into
 
